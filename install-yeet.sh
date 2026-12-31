@@ -66,10 +66,8 @@ main() {
   # alone: over an older yeet that would keep the old yeetd serving the
   # new CLI, and it refuses the new CLI's requests. Restart also starts
   # a daemon that is not running, so a first install takes the same path.
-  # A restart that fails is left to the wait below, which says where to
-  # look.
   sudo systemctl enable yeetd
-  sudo systemctl restart yeetd || :
+  sudo systemctl restart yeetd
 
   # systemctl returns once yeetd is forked and its socket appears a moment
   # later. Wait for it, so a yeet login pasted after this script cannot
