@@ -53,7 +53,10 @@ omarchy plugin add https://github.com/yeet-src/omarchy-proctop --enable
 Then run the pinned installer from the plugin checkout and log in. The
 installer fetches a fixed yeet release for your architecture, checks the
 package's sha256 and signature against values written in the script, installs
-it and starts the daemon:
+it and starts the daemon. It then runs `yeet extra add all`. In this release
+that adds one extra, prompts: a block on using yeet in the instructions of the
+coding agents in your home directory, such as `~/.claude/CLAUDE.md`.
+`yeet extra remove prompts` undoes it:
 
 ```sh
 sh ~/.config/omarchy/plugins/cx.yeet.proctop/install-yeet.sh
